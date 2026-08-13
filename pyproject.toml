@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "linkedin-job-automation"
+version = "0.1.0"
+description = "Local, review-first LinkedIn Easy Apply assistant"
+requires-python = ">=3.9"
+dependencies = [
+  "playwright==1.54.0",
+  "PyYAML==6.0.2",
+  "fastapi==0.116.1",
+  "uvicorn[standard]==0.35.0",
+  "python-multipart==0.0.20",
+]
+
+[project.scripts]
+linkedin-job-bot = "linkedin_job_automation.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

@@ -1,0 +1,22 @@
+.ai-status-card {
+  display: grid;
+  grid-template-columns: 44px 1fr auto;
+  gap: 14px;
+  align-items: center;
+  border: 1px solid #d9e5f8;
+  background: #f8fbff;
+  border-radius: 14px;
+  padding: 17px 19px;
+}
+
+.ai-status-card.warning { border-color: #f2dfbc; background: #fffaf1; }
+.ai-status-icon { width: 42px; height: 42px; border-radius: 12px; background: #e5eeff; color: #2865d6; display: grid; place-items: center; }
+.ai-status-card.warning .ai-status-icon { background: #fff0d5; color: #b66b08; }
+.ai-status-card h2 { font: 700 14px Manrope; margin: 4px 0; color: var(--ink); }
+.ai-status-card p { font-size: 10px; color: #748095; margin: 0; line-height: 1.5; }
+.ai-status-card .toggle-line { min-width: 240px; background: #fff; }
+
+@media(max-width: 760px) {
+  .ai-status-card { grid-template-columns: 42px 1fr; }
+  .ai-status-card .toggle-line { grid-column: 1 / -1; min-width: 0; }
+}

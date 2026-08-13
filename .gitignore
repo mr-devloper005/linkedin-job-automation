@@ -1,0 +1,17 @@
+.venv/
+.env
+__pycache__/
+.pytest_cache/
+*.pyc
+config.yml
+browser-profile/
+.playwright-browsers/
+data/
+resume/*.pdf
+resume/*.docx
+screenshots/
+reports/
+node_modules/
+dist/
+tools/node_modules
+data/export-input-*.json

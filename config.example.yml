@@ -1,0 +1,57 @@
+searches:
+  - keywords: "Python Developer"
+    location: "India"
+    date_posted: "past_week"
+    workplace_type: "any"
+    experience_level: "any"
+  - keywords: "Backend Engineer"
+    location: "Remote"
+    date_posted: "past_24_hours"
+    workplace_type: "remote"
+    experience_level: "mid_senior"
+
+preferences:
+  include_keywords:
+    - python
+    - django
+    - fastapi
+    - backend
+  exclude_keywords:
+    - unpaid
+    - internship
+  preferred_locations:
+    - remote
+    - india
+  minimum_match_score: 50
+  max_applications_per_run: 5
+  easy_apply_only: true
+
+applicant:
+  resume_path: "resume/resume.pdf"
+  name: ""
+  email: ""
+  headline: ""
+  phone: "+91XXXXXXXXXX"
+  city: "Your City"
+  years_of_experience: "3"
+  current_company: "Your Company"
+  notice_period: "30 days"
+  salary_expectation: ""
+
+# Labels are matched case-insensitively. Add answers as LinkedIn asks new questions.
+answers:
+  "are you legally authorized to work": "Yes"
+  "will you now or in the future require sponsorship": "No"
+  "how many years of work experience do you have with python": "3"
+
+browser:
+  headless: false
+  slow_mo_ms: 250
+  profile_dir: "browser-profile"
+
+ai:
+  enabled: true
+  model: "gpt-5.4-nano"
+  minimum_confidence: 0.85
+  max_calls_per_run: 25
+  timeout_seconds: 20
